@@ -1,0 +1,24 @@
+[project]
+name = "bestsellers-ds"
+version = "0.4.0"
+description = "Data Science pipeline for bestselling books analysis and predictive modeling"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "pandas>=2.1.0",
+    "pyarrow>=14.0.0",
+    "python-dotenv>=1.0.0",
+    "matplotlib>=3.8.0",
+    "kagglehub>=0.3.0",
+    "gender-guesser>=0.4.0",
+    "scikit-learn>=1.4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

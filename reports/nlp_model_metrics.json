@@ -1,0 +1,18 @@
+{
+  "train_rows": 407,
+  "test_rows": 146,
+  "models": {
+    "synopsis_only_nlp": {
+      "roc_auc": 0.6519,
+      "pr_auc": 0.5555
+    },
+    "hashtags_only": {
+      "roc_auc": 0.6866,
+      "pr_auc": 0.627
+    },
+    "combined_nlp_hashtags_pages": {
+      "roc_auc": 0.717,
+      "pr_auc": 0.6743
+    }
+  }
+}

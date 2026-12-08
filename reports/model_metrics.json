@@ -1,0 +1,69 @@
+{
+  "split_year": 2018,
+  "train_rows": 480,
+  "test_rows": 180,
+  "gender_distribution_by_class": {
+    "female": {
+      "0": 165,
+      "1": 138
+    },
+    "male": {
+      "0": 135,
+      "1": 167
+    },
+    "unknown": {
+      "0": 30,
+      "1": 25
+    }
+  },
+  "models": {
+    "logistic_regression": {
+      "roc_auc": 0.7826,
+      "pr_auc": 0.7743,
+      "accuracy": 0.7167,
+      "f1": 0.7182,
+      "confusion_matrix": [
+        [
+          64,
+          26
+        ],
+        [
+          25,
+          65
+        ]
+      ]
+    },
+    "random_forest": {
+      "roc_auc": 0.798,
+      "pr_auc": 0.8083,
+      "accuracy": 0.7,
+      "f1": 0.73,
+      "confusion_matrix": [
+        [
+          53,
+          37
+        ],
+        [
+          17,
+          73
+        ]
+      ]
+    },
+    "random_forest_no_gender": {
+      "roc_auc": 0.8037,
+      "pr_auc": 0.8058,
+      "accuracy": 0.7056,
+      "f1": 0.731,
+      "confusion_matrix": [
+        [
+          55,
+          35
+        ],
+        [
+          18,
+          72
+        ]
+      ]
+    }
+  }
+}
